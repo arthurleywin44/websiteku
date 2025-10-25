@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Situs Contoh</title>
+  <meta name="description" content="Situs portfolio / landing page modern, responsif, cepat, dan mudah dikustom." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark */
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#06b6d4; /* cyan */
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --maxw:1100px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,#041226 0%, #071022 60%), var(--bg);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:24px 16px;
+    }
+    .container{max-width:var(--maxw);margin:0 auto}
+
+    /* NAV */
+    header{position:sticky;top:16px;z-index:40}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;background:transparent;padding:10px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:800}
+    nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .cta{background:linear-gradient(90deg,var(--accent),#7c3aed);padding:8px 12px;border-radius:10px;color:#021022;font-weight:700}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:38px 12px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);box-shadow:0 6px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+    .hero-grid{display:flex;flex-direction:column;gap:14px}
+    h1{font-size:clamp(1.6rem,3.8vw,2.6rem);margin:0}
+    p.lead{color:var(--muted);margin:0 0 8px}
+    .hero-actions{display:flex;gap:12px}
+    .btn{padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);background:var(--glass);font-weight:700}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#7c3aed);color:#021022;border:0}
+
+    /* FEATURES */
+    .grid-3{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .feature-title{font-weight:700;margin:0 0 6px}
+    .feature-desc{color:var(--muted);font-size:0.95rem}
+
+    /* PORTFOLIO */
+    .portfolio{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+    .work{display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .work .thumb{height:160px;background:linear-gradient(135deg,#07202b,#0b1b2b);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .work .meta{padding:10px}
+
+    /* CONTACT */
+    form{display:grid;gap:8px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;background:#031226;border:1px solid rgba(255,255,255,0.04);color:inherit}
+    input::placeholder,textarea::placeholder{color:rgba(230,238,246,0.4)}
+    .muted{color:var(--muted);font-size:0.95rem}
+
+    footer{margin-top:20px;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media(min-width:720px){
+      .hero{grid-template-columns:1fr 420px}
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+      .portfolio{grid-template-columns:repeat(3,1fr)}
+    }
+
+    /* small utilities */
+    .kicker{font-size:0.85rem;color:var(--accent);font-weight:700}
+    .muted-sm{color:var(--muted);font-size:0.9rem}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav">
+        <div class="brand">
+          <div class="logo">WB</div>
+          <div>
+            <div style="font-weight:800">WebBuilder</div>
+            <div class="muted-sm">Modern, cepat, responsif</div>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div><a class="cta" href="#contact">Hire me</a></div>
+      </div>
+    </header>
+
+    <main style="margin-top:18px">
+      <section class="hero card">
+        <div class="hero-grid">
+          <div class="kicker">Landing Page • Template</div>
+          <h1>Membuat website yang rapi, cepat, dan responsif — siap pakai.</h1>
+          <p class="lead">Template ini cocok untuk portfolio, landing page produk, atau profil pribadi. Sudah dilengkapi layout responsif, aksesibilitas dasar, dan form kontak (mock).</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#works">Lihat Contoh</a>
+            <a class="btn" href="#features">Fitur</a>
+          </div>
+          <div class="muted-sm">Teknologi: HTML5, CSS modern, sedikit JavaScript — mudah dikembangkan ke React atau framework lain.</div>
+        </div>
+
+        <aside style="padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));border-radius:12px">
+          <div style="font-weight:800;font-size:1.05rem;margin-bottom:8px">Quick stats</div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div class="card" style="min-width:120px;flex:1">⚡ Fast performance<br><span class="muted">Optimized CSS</span></div>
+            <div class="card" style="min-width:120px;flex:1">📱 Responsive<br><span class="muted">Mobile-first</span></div>
+            <div class="card" style="min-width:120px;flex:1">🔒 Accessible<br><span class="muted">Semantic HTML</span></div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="features" style="margin-top:18px">
+        <div class="kicker">Features</div>
+        <div class="grid-3" style="margin-top:10px">
+          <div class="card">
+            <div class="feature-title">Desain Modern</div>
+            <div class="feature-desc">Typography bersih, layout grid, dan warna yang seimbang untuk fokus pada konten.</div>
+          </div>
+          <div class="card">
+            <div class="feature-title">Mudah Dikustom</div>
+            <div class="feature-desc">Variabel CSS dan struktur sederhana memudahkan kustomisasi warna, layout, dan konten.</div>
+          </div>
+          <div class="card">
+            <div class="feature-title">Siap SEO & Perf</div>
+            <div class="feature-desc">Menggunakan semantic HTML, meta, dan gambar placeholder yang ringan.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" style="margin-top:18px">
+        <div class="kicker">Portfolio</div>
+        <div class="portfolio" style="margin-top:10px">
+          <a class="work" href="#">
+            <div class="thumb">Project A</div>
+            <div class="meta">
+              <div style="font-weight:700">Web E-Commerce</div>
+              <div class="muted">Toko online, checkout cepat, dan optimasi mobile.</div>
+            </div>
+          </a>
+          <a class="work" href="#">
+            <div class="thumb">Project B</div>
+            <div class="meta">
+              <div style="font-weight:700">Landing Product</div>
+              <div class="muted">Konversi tinggi, CTA jelas, dan UI terfokus.</div>
+            </div>
+          </a>
+          <a class="work" href="#">
+            <div class="thumb">Project C</div>
+            <div class="meta">
+              <div style="font-weight:700">Portfolio Foto</div>
+              <div class="muted">Galeri cepat dan layout grid adaptif.</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <div class="kicker">Contact</div>
+        <div class="card" style="margin-top:10px;padding:18px">
+          <form id="contactForm" onsubmit="return handleSubmit(event)">
+            <label class="muted">Nama</label>
+            <input id="name" placeholder="Nama lengkap" required />
+            <label class="muted">Email</label>
+            <input id="email" type="email" placeholder="email@contoh.com" required />
+            <label class="muted">Pesan</label>
+            <textarea id="message" rows="4" placeholder="Tulis pesan singkat" required></textarea>
+            <div style="display:flex;gap:10px;margin-top:8px">
+              <button class="btn primary" type="submit">Kirim Pesan</button>
+              <button class="btn" type="button" onclick="resetForm()">Reset</button>
+            </div>
+            <div id="status" class="muted-sm" style="margin-top:8px"></div>
+          </form>
+        </div>
+      </section>
+
+      <footer style="margin-top:18px">
+        © <span id="year"></span> WebBuilder • Dibuat dengan ♥
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Small JS helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const status = document.getElementById('status');
+
+      if(!name || !email || !message){
+        status.textContent = 'Lengkapi semua field terlebih dahulu.';
+        return false;
+      }
+
+      // Mock send (replace with real API later)
+      status.textContent = 'Mengirim...';
+      setTimeout(()=>{
+        status.textContent = 'Pesan terkirim! Saya akan menghubungi Anda lewat email.';
+        e.target.reset();
+      },900);
+      return false;
+    }
+
+    function resetForm(){
+      document.getElementById('contactForm').reset();
+      document.getElementById('status').textContent='';
+    }
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = a.getAttribute('href');
+        if(target === '#') return;
+        const el = document.querySelector(target);
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    });
+  </script>
+</body>
+</html>
